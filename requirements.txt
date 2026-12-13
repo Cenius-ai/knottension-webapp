@@ -1,0 +1,4 @@
+# KnotTension is standard library only - there are no third-party packages.
+#
+# This file exists so `pip install -r requirements.txt` is a valid, idempotent
+# no-op on every machine. Pins go here if a dependency is ever added.

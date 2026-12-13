@@ -1,0 +1,16 @@
+# user data
+knottension_data.json
+knottension_data.json.bak
+*.bak
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# environment (KnotTension needs no configuration; keep .env out of git anyway)
+.env
