@@ -23,7 +23,7 @@ _Local clone? See [Quick start](#quick-start) below. cenius.ai is the zero-setup
 
 ## Architecture
 
-No external services required: the entire command-line tool runs from this Full-stack app repo (25 files). `./install.sh` gets you from a fresh clone to a running instance with sample data in a single step. Installation walkthrough: [`INSTALL.md`](INSTALL.md).
+No external services required: the entire command-line tool runs from this Full-stack app repo (15 files). `./install.sh` gets you from a fresh clone to a running instance with sample data in a single step. Installation walkthrough: [`INSTALL.md`](INSTALL.md).
 
 ## Features
 
